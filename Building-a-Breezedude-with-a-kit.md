@@ -2,6 +2,9 @@ If you don't want to deal with building the hardware, you can buy a ready-made k
 
 The kit contains all components you need to set up your FANET wind station sender. You still require a compatible wind sensor and - depending on the FANET coverage of your stations location - host a FANET/OGN groundstation within rage.
 
+<br><img src="https://github.com/user-attachments/assets/32b3c55d-bf5a-4a9c-9b3f-163092238a7e" width=450><br>
+
+
 #### Check your network coverage
 The range of the FANET signal depends on your surrounding. In general, a line of sight between sender and groundstation is required. It may work beyond line of sight, but then needs to be tested.
 
