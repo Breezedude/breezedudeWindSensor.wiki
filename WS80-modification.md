@@ -9,9 +9,25 @@ The WS80 can be modified to output the measurement data via UART as a human read
 <br><img src="https://github.com/user-attachments/assets/92382132-8988-4481-86cd-7bce996543b6" width="350">
 5. Open the lower part of the sensor by removing the 4 screws and cut all around the silicon sealed gap. Lever the two parts apart with a cutter.
 <br><img src="https://github.com/user-attachments/assets/be4555d1-c508-4ac5-80d1-313254449c00" width="350">
+6. Remove the supercap. Desolder its terminals, remove the shrinktube on the top and carefully pull it out (most difficult part). When removed, remove the old heating wire and drill a hole for the new wire in the same position. The hole should be as much in the center as possible, but not completely centered as there will be the mounting screw. Install the wire, strip it to your needs and place the supercap back in place. Add some silicone for sealing the cable.
 7. Connect the UART data line (TX on sensor) to T46. To supply the sensor with external 3.3V connect to positive and negative of the battery holder
 <br><img src="https://github.com/user-attachments/assets/7b07b653-9ba7-45a4-83b0-6f17aa7696f3" width="350">
 8. Test the UART output of the sensor, assemble in reverse order. Add some silicone to seal the lower part.
+
+9. For mounting the sensor with some distance to a pole a 50cm long 15mm or 16mm aluminium tube is used. I recommend 16mm tubes as they have a better fit. Press/rotate the tube into the counterpart of the WS80 until you completely cover the 3mm hole. Mark both positions of the holes. Remove the tube, drill the holes and check for fit.
+<br><img src="https://github.com/user-attachments/assets/c962cbe6-8862-47ca-8d4f-4bee60c9fc7c" width="350"><br>
+If it fits, drill the holes on the other side of the tube for the pole mount. Leave a bit of space for a cable gland in the end. Make sure it is 90° off to the sensor.
+<br><img src="https://github.com/user-attachments/assets/3c726dc5-7d70-4b0c-b826-cbe5632a9da6" width="350"><br>
+Put in the plastic counterpart and place it with a tweezer while fastening a M4x12 screw
+<br><img src="https://github.com/user-attachments/assets/a32865e2-ecac-4c02-bb80-e49aa9c17def" width="350"><br>
+The result should look like this.
+<br><img src="https://github.com/user-attachments/assets/5cb3fdaa-f0ac-42c0-ba51-8205732abc22" width="350"><br>
+<br><img src="https://github.com/user-attachments/assets/c9951228-d66a-48cc-ae10-484050d8c64a" width="350"><br>
+Add a cable gland to avoid water getting in the tube. Make it fit using some electrical tape. This depends on your inner diameter of the tube.
+<br><img src="https://github.com/user-attachments/assets/ef3c482d-08da-401c-84d5-28561b46d50b" width="350"><br>
+Ready to mount
+<br><img src="https://github.com/user-attachments/assets/c3714150-8aae-47c6-b62e-056702b0254f" width="350"><br>
+
 
 
 
