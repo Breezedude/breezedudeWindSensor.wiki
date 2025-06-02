@@ -20,3 +20,21 @@ The [adafruit bootloader](https://github.com/adafruit/uf2-samdx1) is used. A bin
 Connect SDWIO, SWDCLK, GND and apply battery voltage for flashing. The blue LED should start fading after flashing.
 
 After flashing the bootloader once, the firmware and bootloader can be updated by drag&drop UF2 updates.
+
+## Prepare the housing
+Insert the sealing in the cover, drill holes for antenna (M20), sensor cable (M12), pressure valve (M6) and solar cell (12mm)
+You can use the screws provided or replace them with M3x12 and melt nuts
+<br><img src="https://github.com/user-attachments/assets/6e0fad47-8731-49a1-9f33-cec5beaa0d57" width="350"><br>
+For mounting on the pole add some M5 melting nuts in the back
+<br><img src="https://github.com/user-attachments/assets/46efa170-e485-4353-be4d-9e36da7011cd" width="350"><br>
+Make a mounting plate according to your needs
+<br><img src="https://github.com/user-attachments/assets/19a23e9f-ca65-42dd-b42e-9addcf40931c" width="350"><br>
+
+Glue the solar cell using some neutral silicon. Mark the polarity as you can not see the labels afterwards.
+<br><img src="https://github.com/user-attachments/assets/7d83eb57-503e-47b9-a73d-868ee449a1f3" width="350"><br>
+When cured, solder the wires
+<br><img src="https://github.com/user-attachments/assets/70332dc7-e73c-4932-8053-13e5752d5a88" width="350"><br>
+The finished setup could look like this
+<br><img src="https://github.com/user-attachments/assets/ce0e3003-85dc-4b86-8939-130368c0f292" width="350"><br>
+
+
