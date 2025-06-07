@@ -50,7 +50,7 @@ The plugs are color-coded and must be plugged in accordingly. The pinout is labe
 
 The solder jumper (J1) connects the power of the USB port to the solar cell input (with a diode). When the jumper is closed (default) the battery can be charged by USB (65mA charge current). There currently is no battery charge / level indicator. The software is not designed to send weather data while USB is enumerated.
 
-3V3 of UART
+The 3V3 pin of the UART connector (black) can be switch off if battery is low.
 
 ### Setup recommendations
 
