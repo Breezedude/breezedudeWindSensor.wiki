@@ -64,6 +64,10 @@ The 3V3 pin of the UART connector (black) can be switch off if battery is low.
 * It is advisable to check the function before installation on the pole. The LED of the WS80 sensor flashes every 4 seconds. When sending weather data, the blue LED on the circuit board lights up briefly. You can check the send signals using a GxAirCom ground station or a FANET compatible vario.
 * Do not forget to plug the solar cell (black connector)! You can monitor the battery level directly with GxAirCom, but it is not transmitted to the OGN.
 
+### Tools required
+For setting up the wind station your require a USB-C cable for config, a TX10 torx screwdriver for the cover and a 13mm socket or wrench for the pipe clamp.
+
+
 ### Troubleshooting
 I you have Problems with your setup, you have the following options to check the functionality:
 * When pressing the reset button, the blue LED should be on for a few hundered milliseconds. If nothing light up at all, check the battery connection and voltage with a voltagemeter or disconnect all connectors, remove the battery and power with USB (J1 needs to be closed)
