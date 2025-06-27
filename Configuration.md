@@ -24,4 +24,8 @@ Parameters can be enabled `1` or disabled `0`
 
 Any comments can be included in the configuration file using `#` in front of a line. Whitespaces should be removed automatically. For additional parameters see sourcecode (dev & debug only).
 
+### Intervals
+Recommended broadcast intervals are 40 sec for weatherdata and 300 sec for station name. These values are tested. When using more frequent transmission, the battery may deplete. When mounted in shaded locations, it may be necessary to increase the intervals slightly or use a different housing with a bigger solar cell. 
+An automated reduction of transmission during night or daptive intervals depending on battery level may be added in the future.
+
 _Note: The configuration can also be edited using an Android cell phone or tablet. It is best to prepare the file in advance and only copy it to the Breezdude. In my case, the Android device could not use the mass storage without formatting it first. This should be possible without any problems and should also work afterwards (red LED must remain off). Depending on the file manager/app used, the file is not always written properly when editing (opening directly on the Breezedude drive, the file exists but is 0kb in size). Therefore it is better to just copy it, that works better. If you want to do this with your cell phone, it is best to try out the process at home in peace._
