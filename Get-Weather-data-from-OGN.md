@@ -10,7 +10,7 @@ const net = require('node:net');
 let host = 'aprs.glidernet.org';
 let port_filter = 14580;
 let login = "user N0CALL pass -1 vers node-ogn-client 0.1 filter p/FNT\n"
-var pattern_ws = /(?<name>.*)>.*,(?<received_by>.*):\/(?<time>(([0-1]\d|2[0-3])[0-5]\d[0-5]\dh|([0-2]\d|3[0-1])([0-1]\d|2[0-3])[0-5]\dz))(?<latitude>9000\.00|[0-8]\d{3}\.\d{2})(?<latitude_sign>N|S)(?<symbol_table>.)(?<longitude>18000\.00|1[0-7]\d{3}\.\d{2}|0\d{4}\.\d{2})(?<longitude_sign>E|W)(?<symbol>.)(?<wind_direction>(\d{3}|\.{3}))\/(?<wind_speed>(\d{3}|\.{3}))g(?<wind_speed_peak>(\d{3}|\.{3}))t(?<temperature>(\d{3}|\.{3}))(r(?<rainfall_1h>\d{3}))?(p(?<rainfall_24h>\d{3}))?(h(?<humidity>\d{2}))?(b(?<barometric_pressure>\d{5}))?(?:\s(?<comment>.*))/;
+var pattern_ws = /(?<name>.*)>.*,(?<received_by>.*):\/(?<time>(([0-1]\d|2[0-3])[0-5]\d[0-5]\dh|([0-2]\d|3[0-1])([0-1]\d|2[0-3])[0-5]\dz))(?<latitude>9000\.00|[0-8]\d{3}\.\d{2})(?<latitude_sign>N|S)(?<symbol_table>.)(?<longitude>18000\.00|1[0-7]\d{3}\.\d{2}|0\d{4}\.\d{2})(?<longitude_sign>E|W)(?<symbol>.)(?<wind_direction>(\d{3}|\.{3}))\/(?<wind_speed>(\d{3}|\.{3}))g(?<wind_speed_peak>(\d{3}|\.{3}))(?:t(?<temperature>(\d{3}|\.{3})))?(?:r(?<rainfall_1h>\d{3}))?(?:p(?<rainfall_24h>\d{3}))?(?:h(?<humidity>\d{2}))?(?:b(?<barometric_pressure>\d{5}))?(?:\s(?<comment>.*))?/;
 var pattern_name = /(?<name>.*)>.*,(?<received_by>.*):>(?<time>(([0-1]\d|2[0-3])[0-5]\d[0-5]\dh|([0-2]\d|3[0-1])([0-1]\d|2[0-3])[0-5]\dz)) Name="(?<station_name>.*?)( \((?<alt>\d{1,4})m\))?"(?:\s(?<comment>.*))/;
 
 let reconnectDelay = 1000; // initial delay
