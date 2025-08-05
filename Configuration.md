@@ -4,7 +4,8 @@ To do so, connect the Breezedude to your computer via USB, press reset once and 
 Then download the revised configuration file from the configurator and copy it to the Breezdude flash device (overwrite).
 
 ### Parameter
-Parameters can be enabled `1` or disabled `0`
+Parameters can be enabled `1` or disabled `0`.    
+Not all parameters need to be present in the configuration. If not present, default values are used. See source for default values.
 
 * `NAME=?Test Station` name of the station being broadcasted. The `?` indicates that whitespaces will not be removed. The altitude of the station will be added to the name automatically when send to FANET (will be moved from name to altitude when shown by breezedude.de website)
 * `LON=12.194196` longitude of the stations WGS84 coordinates. must use `.` for decimal
@@ -21,6 +22,9 @@ Parameters can be enabled `1` or disabled `0`
 * `DEBUG=1` print debug messages to UART and I2C (if connected). Can be left enabled
 * `WDT=1` enable watchdog reset. recommended to enable
 * `TESTMODE=1` send fake values to test FANET weather reporting without a sensor connected. requires `SENSOR_WSXX=1`. Only use for testing
+* `LORA_FREQ=868.2` LoRa Frequency. EU (default) is 868.2 MHz, for North America use 920.8 MHz and bandwidth 500 Mhz. See [Protocol](https://github.com/3s1d/fanet-stm32/blob/master/Src/fanet/radio/protocol.txt)
+* `LORA_BW=250` LoRa Bandwidth. EU (default) is 250 kHz, for North America use 500 kHz
+
 
 Any comments can be included in the configuration file using `#` in front of a line. Whitespaces should be removed automatically. For additional parameters see sourcecode (dev & debug only).
 
