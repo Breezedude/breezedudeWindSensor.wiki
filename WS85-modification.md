@@ -1,3 +1,5 @@
+## Attention: WS85 will get an official UART mode. Make sure to use a 4-core wire and connect both data lines (middle pads of 4P pads) in bottom compartment. More instructions will follow soon.
+
 The WS85 can be modified to output the measurement data via UART as a human readable debug message. We can parse this data to extract the current wind data. To do so, the debug mode must be enabled by changing a resistor and adding wires to access the UART port in a waterproof way.
 1. Open the top cover by turning it counter-clockwise
 <br><img src="" height="335"> <img src="" height="335">
