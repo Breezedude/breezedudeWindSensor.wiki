@@ -1,4 +1,16 @@
-If your location is not already within the OGN/FANET coverage, you need to setup your own ground station. The easiest is to use the [GxAirCom project](https://github.com/gereic/GXAirCom) in groundstation mode.
+If your location is not already within the OGN/FANET coverage, you need to setup your own ground station. 
+
+## Using BreezedudeGS
+A simple FANET groundstation. Easy to setup. Simple, but works.   
+Made for Heltec Wireless Stick V3 (Lite)  
+
+<img src="https://github.com/user-attachments/assets/9f3e1ab0-d766-4efe-a425-20a570c94e8f" width="350">   
+
+For instructions see [BreezedudeGS repo](https://github.com/thezenox/breezedudeGS)
+
+## Using GxAirCom 
+
+A popular solution for a selfmade groundstation is to use the [GxAirCom project](https://github.com/gereic/GXAirCom) in groundstation mode.
 
 I recommend the Heltec Wireless Stick V3 (Lite) (Lite = without OLED display) starting at 15$.
 If you start with a factory new hardware, you need to flash the firmware first.
