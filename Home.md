@@ -6,6 +6,7 @@ Currently the following are supported:
 * Davis 6410 or 7911 (requires different connector or adapter)
 * Ecowitt WS80 / Froggit DP1000 ([requires modification](https://github.com/thezenox/breezedude/wiki/WS80-modification) - hard)
 * Ecowitt WS85 ([requires modification](https://github.com/thezenox/breezedude/wiki/WS85-modification) - easy)
+* Ecowitt WS85 UART([requires modification](https://github.com/thezenox/breezedude/wiki/WS85-uart-modification) - easy (recommended))
 * Ecowitt WS90 (possible, but not recommended - no test coverage - see discussion)
 
 
