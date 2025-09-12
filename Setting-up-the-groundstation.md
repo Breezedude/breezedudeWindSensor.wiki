@@ -6,7 +6,7 @@ Made for Heltec Wireless Stick V3 (Lite)
 
 <img src="https://github.com/user-attachments/assets/9f3e1ab0-d766-4efe-a425-20a570c94e8f" width="350">   
 
-For instructions see [BreezedudeGS repo](https://github.com/thezenox/breezedudeGS)
+For instructions see [BreezedudeGS repo](https://github.com/Breezedude/breezedudeGS)
 
 ## Using GxAirCom 
 
