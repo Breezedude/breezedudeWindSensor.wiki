@@ -48,7 +48,7 @@ The plugs are color-coded and must be plugged in accordingly. The pinout is labe
 * Analog sensor (Davis 6410) red
 * I2C (for display) blue
 
-The solder jumper (J1) connects the power of the USB port to the solar cell input (with a diode). When the jumper is closed (default) the battery can be charged by USB (65mA charge current). There currently is no battery charge / level indicator. The software is not designed to send weather data while USB is enumerated.
+The solder jumper (J1) connects the power of the USB port to the solar cell input (with a diode). When the jumper is closed (default) the battery can be charged by USB (65mA charge current). There currently is no external battery charge / level indicator. The software is not designed to send weather data while USB is enumerated.
 
 The 3V3 pin of the UART connector (black) can be switch off if battery is low.
 
@@ -61,8 +61,8 @@ The 3V3 pin of the UART connector (black) can be switch off if battery is low.
 * The solar cell should face south if possible. If the pole is blocking the line of sight of the antenna to the ground station/OGN receiver, a deviation of +-60° is possible without any problems. 
 * The housing is designed to be positioned vertically to avoid snow deposits on the solar cell. Snow deposits on the solar cell of the WS80/WS85 sensor are not critical as it is also supplied with power by the electronics box.
 * The aluminum tube of the WS80 sensor should be horizontal or slightly inclined so that water runs out of the tube away from the sensor.
-* It is advisable to check the function before installation on the pole. The LED of the WS80 sensor flashes every 4 seconds. When sending weather data, the blue LED on the circuit board lights up briefly. You can check the send signals using a GxAirCom ground station or a FANET compatible vario.
-* Do not forget to plug the solar cell (black connector)! You can monitor the battery level directly with GxAirCom, but it is not transmitted to the OGN.
+* It is advisable to check the function before installation on the pole. The LED of the WS80/WS85 sensor flashes every 4 seconds. When sending weather data, the blue LED on the circuit board lights up briefly. You can check the send signals using a ground station or a FANET compatible vario.
+* Do not forget to plug the solar cell (black connector)! You can monitor the battery level directly with the ground station, but it is not transmitted trough the OGN.
 
 ### Tools required
 For setting up the wind station your require a USB-C cable for config, a TX10 torx screwdriver for the cover and a 13mm socket or wrench for the pipe clamp.
@@ -73,19 +73,6 @@ I you have Problems with your setup, you have the following options to check the
 * When pressing the reset button, the blue LED should be on for a few hundered milliseconds. If nothing light up at all, check the battery connection and voltage with a voltagemeter or disconnect all connectors, remove the battery and power with USB (J1 needs to be closed)
 * If the red LED stays on after pressing RESET, there is an issue with the configuration file or a hardware problem. Check the file or try a default configuration. If it does not work with the default configuration, check debug prints on UART/I2C display for hardware faults
 * When connecting a WS80/WS85 sensor, the sensor requires some time to boot. If the breezedude is not sending messages after 30 seconds, try pressing the RESET button.
-
-### Debug
-There is a basic-debug of the Breezedude using the USB connection and the WebSerial terminal of the [configurator](https://breezedude.de/configurator.html). With this you can check for basic functionality and forward the WS80/WS85 UART messages to check the sensor output. As the USB connection changes the software behavior, in this mode it does not transmit FANET data.
-<br><img src="https://github.com/user-attachments/assets/bcc4dead-2d0a-4888-989c-96821af080d8" width=350><br>
-
-For full-debugging connect a TTL (3.3V) UART to Serial adapter to the TX pin of the black connector. Remember to have a ground connected as reference.
-You can use an adapter cable or solder directly to the back of the PCB. 
-<br><img src="https://github.com/user-attachments/assets/9532ebc0-b718-42ab-80bd-a33b6b31093e" width=350><br>
-Use a serial Terminal of your choice, like putty or hterm to view the data. This debug mode works while normal operation if `DEBUG=1` is enabled in the settings file. Make sure to disconnect USB for normal operation
-
-For on-site testing a SSD1306 OLED display can be connected to the I2C connector (blue). The display needs to be connected on boot/reset and `DEBUG=1` enabled.
-<br><img src="https://github.com/user-attachments/assets/9c0d2d51-58a9-42d5-9385-d9bd8c2588dc" width=350><br>
-
 
 More to come...
 
