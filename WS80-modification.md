@@ -1,3 +1,10 @@
+WS80 is a reliable sensor, nevertheless it has some issues:
+* parts of the case will yellow in sunlight (cosmetic)
+* Silicon plug covering USB port may slip out or picked out by birds.
+* The mounting tube ends within the bottom part. if sealing fails and tube is facing slightly downwards, water can fill the lower section.
+* This serial data mod only works to certain firmware, so upgrading stalls.
+Therefore it is not recommended for new builds.
+
 The WS80 can be modified to output the measurement data via UART as a human readable debug message. We can parse this data to extract the current wind data. To do so, the debug mode must be enabled by changing a resistor and adding wires to access the UART port in a waterproof way.
 1. Open the top cover by turning it counter-clockwise
 <br><img src="https://github.com/user-attachments/assets/69ede230-85af-40b0-aa9d-05bc1d01fab3" height="335"> <img src="https://github.com/user-attachments/assets/154a9a88-f108-4fff-b6f2-d4e207646e53" height="335">
