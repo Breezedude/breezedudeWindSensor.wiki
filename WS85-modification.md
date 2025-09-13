@@ -1,4 +1,16 @@
-## Attention: This way of data collection is outdated and replaced by WS85 UART mode. See [this page](https://github.com/thezenox/breezedude/wiki/WS85-uart-modification) for instructions.
+## ⚠️ Attention: This type of modification is outdated and replaced by [WS85 UART mode](https://github.com/breezedudeWindSensor/wiki/WS85-uart-modification)
+
+## Upgrade already modified WS85 to UART
+If you already have a already modified (old method) WS85 sensor with 3-core wire attached, you can leave the wire as is and just modify the top part. This requires WS85 firmware to have a default baud rate of 115200 and autosend enabled (not available yet, coming soon).
+
+* Remove 1M ohm resistor
+* Add 10k-1M pulldown resistor to R4
+* Close solder jumpers JP2, JP3 and open JP4 to enable UART mode
+* Connect a wire from pin 4 of U2 to the second pin of J8
+
+This needs to be confirmed.
+
+## Old Modification (not recommended for new builds)
 
 The WS85 can be modified to output the measurement data via UART as a human readable debug message. We can parse this data to extract the current wind data. To do so, the debug mode must be enabled by changing a resistor and adding wires to access the UART port in a waterproof way.
 1. Open the top cover by turning it counter-clockwise
