@@ -1,10 +1,10 @@
 If you want to build it from scratch yourself, here is a short guide. This is not meant to be a easy step-by-step manual and may require some basic knowledge in embedded development, SMD soldering skills and programming. Fells free to share your build in the [discussion](https://github.com/Breezedude/breezedudeWindSensor/discussions).
 
 ## Getting the PCB
-The KiCAD files are included in the repo. Generate gerber files (+BOM/CPL) using a [fabrication plugin](https://github.com/Bouni/kicad-jlcpcb-tools) of your choice. You can choose ordering a naked PCB and source & solder the components yourself or order a SMD pre-assembled PCB. LoRa modules may be out of stock and need to be purchased before. Battery holder, connectors and SMA connector can be soldered by hand and need to be sourced seperatly. If you want colored connectors, you can order them from LCSC (see below), otherwise just get a [JST-PH crimping kit off amazon](https://www.amazon.de/PEBA-Crimpzange-Steckverbinder-Pin-Header-IC-Stecker/dp/B0C5D4ZWSZ) including some plugs & sockets.
+The KiCAD files are included in the repo. Generate gerber files (+BOM/CPL) using a [fabrication plugin](https://github.com/Bouni/kicad-jlcpcb-tools) of your choice. You can choose ordering a naked PCB and source & solder the components yourself or order a SMD pre-assembled PCB. I recommend [JLC-PCB](https://jlcpcb.com/). The LoRa modules may be out of stock and need to be purchased before. Battery holder, connectors and SMA connector can be soldered by hand and need to be sourced seperatly. If you want colored connectors, you can order them from LCSC (see below), otherwise just get a [JST-PH crimping kit off amazon](https://www.amazon.de/PEBA-Crimpzange-Steckverbinder-Pin-Header-IC-Stecker/dp/B0C5D4ZWSZ) including some plugs & sockets.
 
-For private use (within your club and the friends of the other club...) this can be done free of charge. If you plan to sell the boards (commercially) a small licensing fee will help support my work (see LICENSE for details).     
-If you get some boards fabricated and sell the leftovers on tindie or kleinanzeigen for more than just the hardware cost, make sure to hit the "buy me a Landebier" button. It takes a lot of time to document everything in a way that everyone can get it working, I don't do this part for myself ;)
+❗ For private use (within your club and the friends of the other club...) this can be done free of charge. If you plan to sell the boards (commercially) a small licensing fee will help support my work (see LICENSE for details).     
+If you get some boards fabricated and sell the leftovers on tindie or kleinanzeigen for more than just the hardware cost, make sure to hit the "🍺 buy me a Landebier" button. It takes a lot of time to document everything in a way that everyone can get it working, I don't do this part for myself ;)
 
 ## Sourcing required parts
 These are the parts recommended for using as they are tested in my builds. You can choose any other as well. I try to keep the links up to date. The prices are just material and sometimes broken down to 1pcs. Best supplier for Germany. Not including shipping cost.
@@ -13,11 +13,12 @@ These are the parts recommended for using as they are tested in my builds. You c
 * 1m cable 4 core (e.g. old USB cable) 1€
 - [Case](https://www.reichelt.de/de/de/shop/produkt/industriegehaeuse_88_x_64_x_42_mm_ip65_lichtgrau-324303?nbc=1) 3€
 - [868Mhz antenna](https://de.aliexpress.com/item/32971572938.html) 2€
+- [SMA Edge connector](https://de.aliexpress.com/item/10000000835065.html) 0.25€
 - [5V solar cell 60x60mm](https://de.aliexpress.com/item/4000528815047.html) 1-2€
 - Li-Ion rechargeable battery 16340 3.7V ~700mAh (ebay, any online battery shop) 3-5€
 - cable glands and nuts (2x [PG7](https://www.reichelt.de/de/de/shop/produkt/kabelverschraubung_pg7_grau_10er-pack-281164), 1x [M20 for 13mm](https://www.reichelt.de/de/de/shop/produkt/kabelverschraubung_syntec_m20_x_1_5_mm_7_0_-_13_0_mm-299755?nbc=1)) 2€
 
-- [Waterproof vent plug M6](https://www.reichelt.de/de/de/shop/produkt/druckausgleichselement_m6_grau_2_stueck-371153?nbc=1) 0.90€
+- [Waterproof vent plug M6](https://www.reichelt.de/de/de/shop/produkt/druckausgleichselement_m6_grau_2_stueck-371153?nbc=1) 0.90€/[0.40€](https://de.aliexpress.com/item/1005007364150372.html)
 - 2x [mounting clamp 48mm](https://www.ebay.de/itm/263444814415) 1€
 - 50cm [aluminium square-round tube](https://alu-spezi.de/epages/39916185-3f40-410c-8304-8e98310e5b8d.sf/de_DE/?ObjectPath=/Shops/39916185-3f40-410c-8304-8e98310e5b8d/Products/%22E1Vier%2013%2C5x13%2C5x1%2C25%22) 1.50€
 - Some Nuts, screws & aluminum plates for build a mounting adapter
@@ -46,7 +47,8 @@ LSCS parts:
 
 
 ## Prepare the housing
-Insert the sealing in the cover, drill holes for antenna (M20), sensor cable (M12), pressure valve (M6) and solar cell (12mm). I use a lasercutter for this and rework with a drill afterwards.
+Insert the sealing in the cover, drill holes for antenna (M20), sensor cable (M12), pressure valve (M6) and solar cell (12mm). I use a lasercutter for this and rework with a drill afterwards.     
+⚠️ The space layout of the holes is really tight on the housing used. Make sure to work precisely and check your layout before drilling.
 You can use the screws provided or replace them with M3x12 and melt nuts
 <br><img src="https://github.com/user-attachments/assets/6e0fad47-8731-49a1-9f33-cec5beaa0d57" width="350"><br>
 For mounting on the pole add some M5 melting nuts in the back
