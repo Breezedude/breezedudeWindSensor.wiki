@@ -5,7 +5,7 @@ The WS85 can be modified to output the measurement data via UART as compact bina
 <br><img src="" width="350">
 3. remove resistors R2 and R3 to disconnect the power of the internal RF unit
 <br><img src="https://github.com/user-attachments/assets/2973a587-2460-4151-8637-ebae8b14f4a7" width="350">
-4. Close solderjumper J2 and J3, keep J4 open. This enabled UART mode.
+4. Close solderjumper J2 and J3, keep J4 open. This enables UART mode.
 <br><img src="https://github.com/user-attachments/assets/7bd29a5f-21e3-48f5-afd1-f33dbffb9515" width="350">
 5. Add a wire from pad1 to pad 7 of U2. Add a wire from pad 4 to pad 6 of U2. 
 <br><img src="https://github.com/user-attachments/assets/115bb77a-0964-4fe0-8a3e-fb20cd94f2df" width="350">
