@@ -1,5 +1,6 @@
 ### Basics
-<img src="https://github.com/user-attachments/assets/04dfe927-e32d-4658-9bec-7ae3ac2bae0e" width=450><br>
+
+<img src="https://github.com/user-attachments/assets/411d89d9-c4d5-425a-85df-23597b242021" width=450><br>
 
 #### 🔋 Battery
 A breezedude requires a 16340 (sometimes called CR123A) rechargeable 3.7V Li-Ion battery. This may be included in your kit, depending on your country.  
