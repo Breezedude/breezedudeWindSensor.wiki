@@ -1,20 +1,36 @@
-## Flashing the bootloader
-A factory new SAMD21 IC ships without any firmware. For programming, it requires a compatible SWD programmer. The [adafruit bootloader](https://github.com/adafruit/uf2-samdx1) is used. A binary of a custom breezedude version is included in this repo (only changed the USB PIDs & descriptor and names of the bootloader flash drive)
+## ⚡ Flashing the bootloader
+A factory new SAMD21 IC ships without any firmware. For programming, it requires a compatible SWD programmer. The [adafruit bootloader](https://github.com/adafruit/uf2-samdx1) is used.    
+A binary of a custom breezedude version is included in this repo (only changed the USB PIDs & descriptor and names of the bootloader flash drive)
 
-Connect SDWIO, SWDCLK, GND and apply battery voltage for flashing. The blue LED should start fading after flashing.
+Compatible programmers:
+* Segger J-Link (EDU)
+* DAPLink / CMSIS-DAP
+>⚠️**ST-Link does not work with SAMD21**
 
-After flashing the bootloader once, the firmware and bootloader can be updated by drag&drop UF2 updates.
+For flashing:
 
-Bootloader flashing using a [3$ DAPLink](https://de.aliexpress.com/item/1005005179317135.html) as programmer
-<br><img src="https://github.com/user-attachments/assets/1d8ee55a-b6d8-4626-85be-335001998a83" width="350"><br>
-1.27mm Pinheader as kind of pressfit the SWD socket
+* Connect SDWIO, SWDCLK, GND and apply battery voltage for flashing.
+* Flash the binary with the tool of your chice
+* The blue LED should start fading after flashing.
+* After flashing the bootloader once, the firmware and bootloader can be updated by drag&drop UF2 updates.
+
+1.27mm Pinheader as kind of a pressfit the SWD socket. Make sure to connect GND to your computer if powering externally.
 <br><img src="https://github.com/user-attachments/assets/0fcbfb51-9205-4122-8c3c-1c01a1064b79" width="350"><br>
 
-⚠️**ST-Link does not work with SAMD21**
 
-For just flashing the bootloader binary an open-ocd compatible CMSIS-DAP is the easiest choice. Install open-ocd according to its [documentation](https://openocd.org/pages/getting-openocd.html) (+add to PATH) and run
+### 🔗 Using DAPLink / CMSIS-DAP
 
-`openocd -f interface/cmsis-dap.cfg -f target/at91samdXX.cfg -c "program bootloader-breezedude-v3.16.0-19-atmel.bin verify reset exit 0x00000000"`    
+For just flashing the bootloader binary a cheap open-ocd compatible [DAPLink / CMSIS-DAP programmer](https://de.aliexpress.com/item/1005005179317135.html) is the easiest choice.     
+Install open-ocd according to its [documentation](https://openocd.org/pages/getting-openocd.html) (+add to PATH) 
+
+Bootloader flashing using  as programmer
+<br><img src="https://github.com/user-attachments/assets/1d8ee55a-b6d8-4626-85be-335001998a83" width="350"><br>
+
+Connect the PCB and run
+
+```
+openocd -f interface/cmsis-dap.cfg -f target/at91samdXX.cfg -c "program bootloader-breezedude-v3.16.0-19-atmel.bin verify reset exit 0x00000000"
+```    
 within the bootloader directory.
 
 output should look like this:
@@ -55,8 +71,8 @@ Info : SAMD MCU: SAMD21G18A (256KB Flash, 32KB RAM)
 shutdown command invoked
 ```
 
-## Debugging the Code
-### SWD
+## 🐞 Debugging the Code
+### 🐛 SWD
 For Debugging CMSIS-DAP is currently not supported out of the box for SAMD21. ToDo: Custom script for using open-ocd
 
 The following should work (see [PIO docs](https://docs.platformio.org/en/stable/plus/debugging.html#tools-debug-probes))
@@ -64,19 +80,26 @@ The following should work (see [PIO docs](https://docs.platformio.org/en/stable/
 * [Atmel ICE](https://docs.platformio.org/en/stable/plus/debug-tools/atmel-ice.html)
 * [Segger Jlink](https://docs.platformio.org/en/stable/plus/debug-tools/jlink.html)
 
-### USB
-There is a basic-debug of the Breezedude using the USB connection and the WebSerial terminal of the [configurator](https://install.breezedude.de/configurator.html). With this you can check for basic functionality and forward the WS80/WS85 UART debug messages to check the sensor output. As the USB connection changes the software behavior, in this mode it does not transmit FANET data.
+### 🖥 USB
+There is a basic-debug of the Breezedude using the USB connection and the WebSerial terminal of the [configurator](https://install.breezedude.de/configurator.html). With this you can check for basic functionality and forward the WS80/WS85 UART debug messages to check the sensor output. 
+>⚠️ As the USB connection changes the software behavior, in this mode it does not transmit FANET data.
+
 <br><img src="https://github.com/user-attachments/assets/bcc4dead-2d0a-4888-989c-96821af080d8" width=350><br>
 
-### UART
-For full-debugging (normal operation with deepsleep) connect a TTL (3.3V) UART to Serial adapter to the TX1 pad on the bottom of the PCB. Remember to have a ground connected as reference.     
+### 💻 UART
+For full-debugging (normal operation with deepsleep) connect a TTL (3.3V) UART to Serial adapter to the TX1 pad on the bottom of the PCB. Remember to have GND connected as reference.     
 
-Software before 2025-09 can be debugged on the TX pin of UART sensor port (black connector).You can use an adapter cable or solder directly to the back of the PCB.
+>⚠️ Software before 2025-09 need to be debugged on the TX pin of UART sensor port (black connector).     
+You can use an adapter cable or solder directly to the back of the PCB.
 <br><img src="https://github.com/user-attachments/assets/9532ebc0-b718-42ab-80bd-a33b6b31093e" width=350><br>
-Use a serial Terminal of your choice, like putty or hterm to view the data. This debug mode works while normal operation if `DEBUG=1` is enabled in the settings file. Make sure to disconnect USB for normal operation.
 
-### I²C Display
-For on-site testing a SSD1306 OLED display can be connected to the I2C connector (blue). The display needs to be connected on boot/reset and `DEBUG=1` enabled.     
-This feature is not optimzed or frequently tested
+Use a serial Terminal of your choice, like [putty](https://putty.org/index.html) or [hterm](https://www.der-hammer.info/pages/terminal.html) to view the data. This debug mode works while normal operation if `DEBUG=1` is enabled in the settings file. Make sure to disconnect USB for normal operation.
+
+### 📺 I²C Display
+For on-site testing a SSD1306 OLED display can be connected to the I2C connector (blue). 
+
+>❗ The display needs to be connected on boot/reset and `DEBUG=1` enabled.
+     
 <br><img src="https://github.com/user-attachments/assets/9c0d2d51-58a9-42d5-9385-d9bd8c2588dc" width=350><br>
+>⚠️ This feature is not optimized or frequently tested
 
