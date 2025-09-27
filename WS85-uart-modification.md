@@ -15,6 +15,5 @@ The WS85 can be modified to output the measurement data via UART as compact bina
 <br><img src="https://github.com/user-attachments/assets/bf1a752f-fcc5-48e9-adbb-a1eb5ed413a3" width="350">
 8. Crimp JST-PH terminal like shown in the picture
 <br><img src="https://github.com/user-attachments/assets/867e3d49-48b5-41ff-b159-b34239d14409" width="180">
-9. Flash Firmware 1.1.5 or newer to the WS85. See [Ecowitt manual & tools](https://www.ecowitt.com/api/quickstart/product?id=308)    
-⚠️Firmware currently available on ecowitts website [does not work](https://github.com/Breezedude/breezedudeWindSensor/discussions/13). Take [this](http://install.breezedude.de/WS85_V1.1.5_APP_20250718.hex) instead.
+9. Flash Firmware 1.1.6 or newer to the WS85. See [Ecowitt manual & tools](https://www.ecowitt.com/api/quickstart/product?id=308)    
 10. Test the UART output of the sensor, assemble in reverse order. Optional: Add a ziptie as strain relief and some silicone to seal the cable outlet.
