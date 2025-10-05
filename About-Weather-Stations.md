@@ -1,9 +1,10 @@
 If you are looking for a weather/wind station suitable for paragliding sites, here is a technology and market overview to help you selecting the right one for you use case. All these station provide open/accessible data. I do not recommend station that submit data only to a input-only ecosystem like weatherunderground, windy or burnair.  
   
-**But first some basics**
+**But first some basics**    
+There is no "one fits all" station for every usecase. Starting from different budged of the installation to power supply and connectivity. There are some that are designed to be used almost everywhere like Holfuy, but they also have some drawbacks and alternatives.
 
 ## Sensor Type
-### Mechanical Cup Sensor
+### Mechanical Cup Sensor (radial)
 * ✅ simple
 * ✅ very low power consumption
 * ❌ vulnerable for freezing and hail
@@ -13,6 +14,7 @@ If you are looking for a weather/wind station suitable for paragliding sites, he
 
 Commonly used types:
 * Davis 6410
+* [Barani](https://www.baranidesign.com/meteowind-iot-pro)
 
 ### Ultrasonic sensors
 * ✅ robust, no moving parts, no wear
@@ -22,6 +24,16 @@ Commonly used types:
 Commonly used types:
 * Lufft, Thies, PCE (1000-2000€)
 * Ecowitt
+
+### Axial Propeller
+* ✅ more robust than radial propeller
+* ❌ wear
+* ❌ vulnerable for freezing, but less damage
+* ❌ mostly expensive
+
+Commonly used types:
+* Young
+* Windbird
 
 ## Communication
 
@@ -44,7 +56,23 @@ To transmit collected weather data to the internet, an uplink is required. Avail
 - ❌ **Cellular and Sigfox networks can not be easily/cost-efficiently extended**
 
 ## What tech to choose?
-coming soon
+This depends on your circumstances and the goal you want to archive. 
+
+If you prefer using a third party network (Cellular 3G/4G, Sigfox,...), you need to have signal coverage on your location. As these are proprietary, you cannot easily extend their network. For coverage checking, there a usually maps of the service provider, but a actual check is recommended.
+
+If you do not have sufficient network coverage or prefer a open solution anyway, you can check for existing (mesh) networks (groundstations) like OGN or LoRaWAN within range. If none exists, you can build your own groundstation if you have a well located (=line of sight) mounting option with internet access (WiFi) and power.
+
+If your are lucky you already have internet/WiFi and/or power at your desired location.
+
+With this basic requirements set, you know your communication technology, what already decimates commonly used solutions.
+
+If you have grid power available, it is possible to use heated sensors. They consume ~200W if temperature is below low single digit degree.
+
+When using FANET you can choose if you require just a weather station or also want a FANET repeater for increasing FANET coverage for live-tracking or relay data of other FANET weather stations.
+
+There are also some LoRa based solutions using the same technology as FANET but with a different protocol (e.g. [TTN](https://www.thethingsnetwork.org/), Meshtastic, Enginko Davis Gateway). These can be either point-to-point or mesh. If using them you need to take care of submitting the received data to a distributor (e.g. openwindmap) yourself. 
+
+more coming soon...
 
 
 ## Market Overview
