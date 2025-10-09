@@ -1,6 +1,6 @@
 The firmware of the Breezedude can be updated by drag&drop of uf2 files.    
 
-⚠️ **Do not blindly upgrade your Breezedudes firmware if its properly working.**
+> ⚠️ **Do not blindly upgrade your Breezedudes firmware if its properly working.**
 
 
 ### 🧪 Test coverage & plan
@@ -45,6 +45,17 @@ A bootloader update is only required, when you are asked to do so.
 * Check bootloader version in INFO_UF2.TXT
 
 ### 🧰 WS80/85/90 firmware update
-The WS80/WS85/WS90 firmware should be updated according to the manual and tools provided by ecowitt. 
+The WS80/WS85/WS90 firmware should be updated according to the manual and tools provided by ecowitt.
 
-Check firmware compatibility notes in Breezedude compatible sensor section before upgrading your firmware.
+ 
+For non-Windows users with J-Link programmer, there is the possibility to flash the .hex file provided by ecowitt via SWD.
+
+Pinout on WS85
+* SWDIO: T17
+* SWDCLK: T18
+* GND
+
+I used a speed of 100, otherwise got errors. Maks sure to not completely erase the flash, as the bootloader is not included in the FW update files. If you did by accident, I can provide a flash readback.
+
+
+> ⚠️ **Check firmware compatibility notes in Breezedude compatible sensor section before upgrading your firmware.**
