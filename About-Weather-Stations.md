@@ -18,6 +18,7 @@ Some are "open" solutions where parts can be easily exchanged for different ones
 Commonly used types:
 * Davis 6410
 * [Barani](https://www.baranidesign.com/meteowind-iot-pro)
+* Peet Bros
 
 ### Ultrasonic sensors
 * ✅ robust, no moving parts, no wear
