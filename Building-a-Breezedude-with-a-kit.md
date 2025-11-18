@@ -42,6 +42,11 @@ For setting up the wind station your require
 * a TX10 torx screwdriver for the cover 
 * a 13mm socket or wrench for the pipe clamp
 
+### ⚙️ Getting the settings ready
+All configuration is stored onboard the breezedude within the flash memory. It can be edited as a textfile accessible over USB.    
+It is recommended to use the [Configurator](https://install.breezedude.de/configurator.html) for generating/editing the file.    
+When finished editing, download and copy&paste the `settings.txt` file onto the Breezedude flash drive.    
+For details see [Configuration section](https://github.com/Breezedude/breezedudeWindSensor/wiki/Configuration)
 
 ### ⁉️ Troubleshooting
 I you have Problems with your setup, you have the following options to check the functionality:
