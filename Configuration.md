@@ -1,7 +1,7 @@
 Location (GPS coordinates), altitude and sensor orientation are set via a text file on the device and can be adjusted manually or via the [configurator](https://install.breezedude.de/configurator.html).
 
 To do so, connect the Breezedude to your computer via USB, press reset once and read in the "settings.txt" file on the mass storage device.
-Then download the revised configuration file from the configurator and copy it to the Breezdude flash device (overwrite).
+Then download the revised configuration file from the configurator and copy it to the Breezdude flash device (overwrite). The filename of the active file must be `settings.txt`.
 
 ### Parameter
 > [!IMPORTANT]
