@@ -51,8 +51,11 @@ For details see [Configuration section](https://github.com/Breezedude/breezedude
 ### ⁉️ Troubleshooting
 I you have Problems with your setup, you have the following options to check the functionality:
 * When pressing the reset button, the blue LED should be on for a few hundered milliseconds. If nothing light up at all, check the battery connection and voltage with a voltagemeter or disconnect all connectors, remove the battery and power with USB (J1 needs to be closed)
-* If the red LED stays on after pressing RESET, there is an issue with the configuration file or a hardware problem. Check the file or try a default configuration. If it does not work with the default configuration, check debug prints on UART/I2C display for hardware faults
+* If the red LED stays on after pressing RESET, there is an issue with the configuration file or a hardware problem. Check the file or try a default configuration. If it does not work with the default configuration, check debug prints on UART/I2C display for hardware faults or try web-serial debug in [Configurator](https://install.breezedude.de/configurator.html) (see picture below). Click the `Reset` button to soft-restart while connected to USB.
 * When connecting a WS80/WS85 sensor, the sensor requires some time to boot. If the breezedude is not sending messages after 30 seconds, try pressing the RESET button.
+
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/175c36c3-7a9a-4e19-8e4a-085502bf3f5a" />
+
 
 🚧 More to come... 
 
