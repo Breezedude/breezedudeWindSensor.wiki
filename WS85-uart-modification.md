@@ -16,4 +16,6 @@ The WS85 can be modified to output the measurement data via UART as compact bina
 8. Crimp JST-PH terminal like shown in the picture
 <br><img src="https://github.com/user-attachments/assets/867e3d49-48b5-41ff-b159-b34239d14409" width="180">
 9. Flash Firmware 1.1.6 or newer to the WS85. See [Ecowitt manual & tools](https://www.ecowitt.com/api/quickstart/product?id=308)    
-10. Test the UART output of the sensor, assemble in reverse order. Optional: Add a ziptie as strain relief and some silicone to seal the cable outlet.
+10. Test the UART output of the sensor. You may use this [WS85 Tester](https://install.breezedude.de/ws85_test.html) and a USB UART adapter providing 3.3V
+<br><img width="350" src="https://github.com/user-attachments/assets/1f11acce-67a7-45ca-944c-01e72ba0aa8d" /><br>
+11. assemble in reverse order. Optional: Add a ziptie as strain relief and some silicone to seal the cable outlet.
