@@ -16,11 +16,11 @@ This table shows tested combinations, that are recommended for new builds
 | Sensor (Firmware)     | avg power Sensor only | avg whole system | Breezedude compatible |Breezedude min. firmware version |
 |-----------------------|-----------------------|------------------|-----------------------|---------------------------------|
 | WS80 (1.2.8)          | 1.05 mA                |                  | ✅                   | V0.5                           |
-| WS80 (1.2.9)          | 14¹ mA                | -                | ❌                   |     -    |
-| WS80 (1.3.1)          | 14¹ mA                | -                | ❌                   |     -    |
-| WS80 (1.3.2)³         | - mA                | -                | ❌                   |     -    |
-| WS85 (1.0.9)          | - mA             |                  | ✅                   |V0.5|
-| WS85 (1.1.2)          | - mA             |                  | ✅                   |V0.5|
+| WS80 (1.2.9)          | 12.25 ¹ mA                | -                | ❌                   |     -    |
+| WS80 (1.3.1)          | 12.25 ¹ mA                | -                | ❌                   |     -    |
+| WS80 (1.3.2)³         | 12.25 ¹ mA                | -                | ❌                   |     -    |
+| WS85 (1.0.9)          | 0.90 mA             | 1.2 mA                 | ✅                   |V0.5|
+| WS85 (1.1.2)          | 0.76 mA             |                  | ✅                   |V0.5|
 | WS85 (1.1.4)          |              |                  |                    | |
 | WS85 UART (1.1.5)     | - mA            | - mA           | ✅                   |V0.6|
 | WS85 UART (1.1.7)     | 297 µA            |           | ✅                   |V0.6|
