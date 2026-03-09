@@ -32,7 +32,7 @@ The pole and location of the wind sensor should fulfill the following requiremen
 * The electronics box must be mounted on the pole with the antenna facing downwards. This prevents water from running through the cable gland into the housing.
 * The solar cell should face south if possible. If the pole is blocking the line of sight of the antenna to the ground station/OGN receiver, a deviation of +-60° is possible without any problems. 
 * The housing is designed to be positioned vertically to avoid snow deposits on the solar cell. Snow deposits on the solar cell of the WS80/WS85 sensor are not critical as it is also supplied with power by the electronics box.
-* The aluminum tube of the WS80 sensor should be horizontal or slightly inclined so that water runs out of the tube away from the sensor.
+* The aluminum tube of the WS80 sensor should be horizontal or slightly inclined so that water runs out of the tube, away from the sensor. With a WS85 this problem is eliminated by design.
 * It is advisable to check the function before installation on the pole. The LED of the WS80/WS85 sensor flashes every 4 seconds. When sending weather data, the blue LED on the circuit board lights up briefly. You can check the send signals using a ground station or a FANET compatible vario.
 * Do not forget to plug the solar cell (black connector)! You can monitor the battery level directly with the ground station, but it is not transmitted trough the OGN.
 
@@ -48,11 +48,25 @@ It is recommended to use the [Configurator](https://install.breezedude.de/config
 When finished editing, download and copy&paste the `settings.txt` file onto the Breezedude flash drive.    
 For details see [Configuration section](https://github.com/Breezedude/breezedudeWindSensor/wiki/Configuration)
 
+### Mounting
+* Mount the sensor facing upwards
+* Rotate the sensor according to the offset value you set in the settings file.
+
+<img width="600" src="https://github.com/user-attachments/assets/339f3605-67f3-49e9-b8ec-04f580977e89" />
+
+* Mount the transmitter with the antenna facing downwards
+* Rotate the solar cell facing south (approximately)
+
+<img width="450" src="https://github.com/user-attachments/assets/313e43b9-2ac3-4c17-840c-bca03d4fa69c" />
+
+
+
 ### ⁉️ Troubleshooting
 I you have Problems with your setup, you have the following options to check the functionality:
-* When pressing the reset button, the blue LED should be on for a few hundered milliseconds. If nothing light up at all, check the battery connection and voltage with a voltagemeter or disconnect all connectors, remove the battery and power with USB (J1 needs to be closed)
+* When pressing the reset button, the blue LED should be on for a few hundred milliseconds. If nothing light up at all, check the battery connection and voltage with a voltagemeter or disconnect all connectors, remove the battery and power with USB (J1 needs to be closed)
 * If the red LED stays on after pressing RESET, there is an issue with the configuration file or a hardware problem. Check the file or try a default configuration. If it does not work with the default configuration, check debug prints on UART/I2C display for hardware faults or try web-serial debug in [Configurator](https://install.breezedude.de/configurator.html) (see picture below). Click the `Reset` button to soft-restart while connected to USB.
 * When connecting a WS80/WS85 sensor, the sensor requires some time to boot. If the breezedude is not sending messages after 30 seconds, try pressing the RESET button.
+* If it stopped working, check the sensor and/or transmitter for water. If there is water inside, completely dry it. If your lucky it will work again. Make sure to find why it drowned and fix it. 
 
 <img width="450" alt="image" src="https://github.com/user-attachments/assets/8063a45e-2281-412e-a05f-89d4a913769b" />
 
