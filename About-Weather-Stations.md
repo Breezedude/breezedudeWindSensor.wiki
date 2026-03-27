@@ -81,13 +81,15 @@ more coming soon...
 
 ## Market Overview
 
-| Name       | Wind Sensor Type                 | Connectivity          | Power requirement     | available to buy, country | price | subsription cost | remarks |
-|------------|-------------------------|-----------------------|-----------------------|------------------|-------|---------|---------|
-| Holfuy     | Davis 6410       | 3G/NB-IoT| Solar | yes / out of stock, EU | ~1800€  |  IoT Sim Card   |  |
-| Windbird   | Custom       | Sigfox | 3 year battery        | yes, FR             | [402€](https://shop.windbird.com/fr/accueil/1-anemometre-windbird-fox.html)      |  30€ / year       |         |
-| GxAirCom   | Davis 6410, Ecowitt RF | FANET (LoRa) / 3G, 4G | Solar/ External power | no, DIY only     |       |         | free / cellular SIM ~10€        |
-| Breezedude | Davis 6410, Ecowitt wired | FANET | Solar | yes, DE  | ~300€ | free |         |
-| Windline   | Ultrasonic | WiFi/4G | external / Solar  | yes, CH | [1680 CHF](https://www.windline.ch/shop/windline-ultraschall-sensor/)      |  10 years incl.  |    |
+|                | Holfuy         | Windbird      | GxAirCom                 | Breezedude              | Windline        |
+|----------------|----------------|---------------|--------------------------|-------------------------|-----------------|
+| Wind Sensor Type | Davis 6410   | Custom        | Davis 6410, Ecowitt RF   | Davis 6410, Ecowitt wired | Ultrasonic     |
+| Connectivity   | 3G/NB-IoT      | Sigfox        | FANET / WiFi/ 3G, 4G    | FANET                   | WiFi/4G         |
+| Power requirement | Solar       | 3 year battery| Solar/ External power    | Solar                   | external / Solar|
+| available to buy, country | yes / (out of stock?), EU | yes, FR | no, DIY only | yes, DE | yes, CH |
+| price          | ~1800€         | 402€          |                          | ~300€                   | 1680 CHF        |
+| subsription cost (per year) | IoT Sim Card | first year incl. / 20€    | free / cellular SIM ~10€ | free                    | 10 years incl.  |
+| remarks        |                |               |                          |                         |                 |
 
 
 ### Other Stations 
