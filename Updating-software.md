@@ -2,8 +2,10 @@ The firmware of the Breezedude can be updated by drag&drop of uf2 files.
 
 > ⚠️ **Do not blindly upgrade your Breezedudes firmware if its properly working.**
 
+## Update Instructions moved to: [install.breezedude.de](https://install.breezedude.de/)
+
 ### 🧪 Test coverage & plan
-❕ The test coverage does only include current hardware versions.     
+❕ The test coverage does only include current hardware versions (V2.x).     
 ❕ Older hardware or deviations might work as well, but are not under test coverage. Update at your own risk and create a backup before. Check for compatibility first.
 
 ✅ Before releasing a new firmware the following tests are performed:
@@ -27,28 +29,11 @@ The firmware of the Breezedude can be updated by drag&drop of uf2 files.
 ### 💾 Backup & Restore
 You can create a backup of your device (including settings file) by copying the current.uf2 file from BREEZEBOOT. To restore just drag & drop it on the device again (see updating).
 
-### ⚙️ Updating the firmware
-* Connect the Breezedude to your computer via USB
-* Press reset button twice. The blue LED should fade slowly and a USB mass storage device "BREEZEBOOT" should be detected on your computer
-* get the latest .uf2 firmware file in release section and copy it on the root of the Breezedude flash drive
-* the Breezedude will restart automatically and connect as a mass storage device containing the settings file
-
-
-
-### 📲 Updating the bootloader
-A bootloader update is only required, when you are asked to do so.
-* Connect the Breezedude to your computer via USB
-* Press reset button twice. The blue LED should fade slowly and a USB mass storage device "BREEZEBOOT" should be detected on your computer
-* copy the .uf2 bootloader update file on the root of the Breezedude flash drive
-* the Breezedude will restart automatically.
-* Check bootloader version in INFO_UF2.TXT
-
 ### 🧰 WS80/85/90 firmware update
 The WS80/WS85/WS90 firmware should be updated according to the manual and tools provided by ecowitt.
 
 For WS85 you can also use the [WebUpdater](https://github.com/Breezedude/WS85_WebFlasher)
 
- 
 For anyone would like to play adround with J-Link programmer, this are the SWD pins on WS85:
 
 * SWDIO: T17
