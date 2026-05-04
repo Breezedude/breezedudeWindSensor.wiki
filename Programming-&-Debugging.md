@@ -1,6 +1,5 @@
 ## ⚡ Flashing the bootloader
-A factory new SAMD21 IC ships without any firmware. For programming, it requires a compatible SWD programmer. The [adafruit bootloader](https://github.com/adafruit/uf2-samdx1) is used.    
-A binary of a custom breezedude version is included in this repo (only changed the USB PIDs & descriptor and names of the bootloader flash drive)
+A factory new SAMD21 IC ships without any firmware. For programming, it requires a compatible SWD programmer. The [adafruit bootloader](https://github.com/adafruit/uf2-samdx1) is used. From V1.0 a [customized bootloader](https://github.com/Breezedude/bootloader_samd21_breezedude) is used. For a .uf2 update file of the bootloader, see [releases](https://github.com/Breezedude/breezedudeWindSensor/releases)
 
 Compatible programmers:
 * Segger J-Link (EDU)
@@ -81,13 +80,13 @@ The following should work (see [PIO docs](https://docs.platformio.org/en/stable/
 * [Segger Jlink](https://docs.platformio.org/en/stable/plus/debug-tools/jlink.html)
 
 ### 🖥 USB
-There is a basic-debug of the Breezedude using the USB connection and the WebSerial terminal of the [configurator](https://install.breezedude.de/configurator.html). With this you can check for basic functionality and forward the WS80/WS85 UART debug messages to check the sensor output. 
->⚠️ As the USB connection changes the software behavior, in this mode it does not transmit FANET data.
+There is a Web based Serial Debug console using the USB connection [Breezedude Web Analyze](https://install.breezedude.de/tools/breezedude-analyze.html). With this you can check for basic functionality and forward the WS80/WS85 UART debug messages to check the sensor output. 
+>⚠️ From V0.7.0 and newer sleep mode with USB is supported. With this the normal operation can be monitored with USB serial outputs. When USB is not connected during startup, USB is disable to save power.
 
 <br><img src="https://github.com/user-attachments/assets/bcc4dead-2d0a-4888-989c-96821af080d8" width=350><br>
 
 ### 💻 UART
-For full-debugging (normal operation with deepsleep) connect a TTL (3.3V) UART to Serial adapter to the TX1 pad on the bottom of the PCB. Remember to have GND connected as reference.     
+For full-debugging connect a TTL (3.3V) UART to Serial adapter to the TX1 pad on the bottom of the PCB. Remember to have GND connected as reference.     
 
 >⚠️ Software before 2025-09 need to be debugged on the TX pin of UART sensor port (black connector).     
 You can use an adapter cable or solder directly to the back of the PCB.
@@ -96,10 +95,11 @@ You can use an adapter cable or solder directly to the back of the PCB.
 Use a serial Terminal of your choice, like [putty](https://putty.org/index.html) or [hterm](https://www.der-hammer.info/pages/terminal.html) to view the data. This debug mode works while normal operation if `DEBUG=1` is enabled in the settings file. Make sure to disconnect USB for normal operation.
 
 ### 📺 I²C Display
+>⚠️ This feature is legacy and not included by default in V1.0 builds.
 For on-site testing a SSD1306 OLED display can be connected to the I2C connector (blue). 
 
 >❗ The display needs to be connected on boot/reset and `DEBUG=1` enabled.
      
 <br><img src="https://github.com/user-attachments/assets/9c0d2d51-58a9-42d5-9385-d9bd8c2588dc" width=350><br>
->⚠️ This feature is not optimized or frequently tested
+
 
