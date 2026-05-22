@@ -35,6 +35,8 @@ Add a cable gland to avoid water getting in the tube. Make it fit using some ele
 Ready to mount
 <br><img src="https://github.com/user-attachments/assets/c3714150-8aae-47c6-b62e-056702b0254f" width="350"><br>
 
+I recommend adding a 10-20 ohm resistor in the VCC line of the WS80 sensor to limit the current during turn on. Otherwise it may occur that the P-Ch MOSFET on the breezedude (for under voltage turn off of the sensor) may get fried.
+
 
 
 
