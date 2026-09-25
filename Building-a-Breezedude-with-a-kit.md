@@ -1,8 +1,11 @@
-If you don't want to deal with building the hardware, you can buy a ready-made kit. Sellers of kits are listed [here](https://breezedude.de/where-to-buy.html)
+If you don't want to deal with building the hardware, you can buy a ready-made kit. Sellers of kits are listed [here](https://install.breezedude.de/where-to-buy.html)
 
 The kit contains all components you need to set up your FANET wind station sender. You still require a compatible wind sensor and - depending on the FANET coverage of your stations location - host a FANET/OGN groundstation within rage.
+> ⚠️ **This page is no longer being updated. see [install.breezedude.de](https://install.breezedude.de/setting-up-a-breezedude.html) for up to date instructions**
 
 <br><img src="https://github.com/user-attachments/assets/32b3c55d-bf5a-4a9c-9b3f-163092238a7e" width=450><br>
+
+
 
 
 #### 📡 Check your network coverage
@@ -69,8 +72,5 @@ I you have Problems with your setup, you have the following options to check the
 * If it stopped working, check the sensor and/or transmitter for water. If there is water inside, completely dry it. If your lucky it will work again. Make sure to find why it drowned and fix it. 
 
 <img width="450" alt="image" src="https://github.com/user-attachments/assets/8063a45e-2281-412e-a05f-89d4a913769b" />
-
-
-🚧 More to come... 
 
 
