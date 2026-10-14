@@ -10,7 +10,7 @@ The WS85 can be modified to output the measurement data via UART as compact bina
 5. Add a wire from pad1 to pad 7 of U2. Add a wire from pad 4 to pad 6 of U2. 
 <br><img src="https://github.com/user-attachments/assets/115bb77a-0964-4fe0-8a3e-fb20cd94f2df" width="350">
 >❗ On PCB 'WHP0283A1V09 2025-11-13' IC U2 is rotated by 180° and two solderjumpers are present. Just close these solder jumpers, no additional wires required.
-><img width="350" alt="image" src="https://github.com/user-attachments/assets/3a10c58f-e5b5-4f1a-89fa-1072a8689817" />
+><br><img width="350" alt="image" src="https://github.com/user-attachments/assets/3a10c58f-e5b5-4f1a-89fa-1072a8689817" />
 
 6. Open the lower part of the sensor by removing the 4 screws from the bottom. 
 <br><img src="" width="350">
